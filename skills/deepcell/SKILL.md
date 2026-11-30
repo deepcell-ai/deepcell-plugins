@@ -62,9 +62,9 @@ the question:
    assumptions for judgment.
 3. **Model** only what must be computed to answer it; nothing to derive, no
    Spreadsheet.
-4. **Conclude** in Reasoning (the user sees it as the Cheatsheet): claims with
-   evidence and arguments, building to one conclusion that answers the
-   question and says what would overturn it.
+4. **Conclude** in Reasoning (the user sees it as the Cheatsheet): claims that
+   say what a figure means, with evidence and arguments, building to one
+   conclusion that answers the question and says what would overturn it.
 5. **Present** what the user asked for, once the conclusion is recorded. A
    Deck explains — each slide one claim, made visible by a chart, a diagram or
    a callout. A Document is precise — each claim as strong as its evidence,
