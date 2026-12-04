@@ -138,11 +138,11 @@ Not steps, and in no order. Apply them with judgment.
   final, and cites it.
 - State what you assumed: an unstated assumption makes work unreviewable.
 - Author and read back in batches: a stage's items, calcs, blocks, their
-  attributes, source cites and calc fixes are one `defs apply`, its claims
-  and edges one `reasoning apply`, its scattered cells one `query` (`deepcell
-  guide generate/structure`). An apply is atomic and refuses as a whole, so a
-  dry run first buys nothing. Put a long payload in a file in your working
-  directory, passed by name — no heredoc, loop or curl; hosts refuse those.
+  attributes, source cites, calc fixes, claims and edges are one `apply`, its
+  scattered cells and ids one `read` (`deepcell guide generate/structure`).
+  An apply is atomic, refuses as a whole and answers with the findings of what
+  it touched: no dry run before it, no lint after it. Pass a long payload as a
+  file in your working directory — no heredoc, loop or curl; hosts refuse them.
   A nonzero exit or a warning means something specific: read it, never retry.
 - Declare the surfaces the work promises when you create the file, and give
   each a minimal version before deepening any one (`deepcell guide
@@ -330,7 +330,7 @@ No agents come with this skill: every role — building the model, writing
 the deck, the research, reviewing deliverables after a change, extracting
 filings and imported workbooks — is yours, at the standard that role's own
 brief sets, not a smaller job. Read a role's brief before your first
-write in it — the model-builder's before the first `defs apply`:
+write in it — the model-builder's before the first `apply`:
 `deepcell guide role/model-builder`, and likewise
 `role/deck-author`, `role/researcher`, `role/deliverable-reviewer`.
 Research by fetching the pages yourself: a page another agent fetched is
@@ -341,7 +341,7 @@ a workbook that is a model: `deepcell guide ingest/model-workbook`.
 The model-builder writes only through typed operations, and the role carries
 that with it: one `write` lays the file skeleton — metadata, statuses,
 contexts and scenarios, nothing more — and every item, calculation, value
-and source after it goes in `defs apply` batches of up to 100 ops
+and source after it goes in `apply` batches of up to 100 ops
 (`guide:generate/whole-doc`, `rule:R1`). A model written as markup is how
 computed results end up typed in.
 
