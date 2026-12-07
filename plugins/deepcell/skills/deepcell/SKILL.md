@@ -341,7 +341,7 @@ a workbook that is a model: `deepcell guide ingest/model-workbook`.
 The model-builder writes only through typed operations, and the role carries
 that with it: one `write` lays the file skeleton — metadata, statuses,
 contexts and scenarios, nothing more — and every item, calculation, value
-and source after it goes in `apply` batches of up to 100 ops
+and source after it goes in `apply` batches
 (`guide:generate/whole-doc`, `rule:R1`). A model written as markup is how
 computed results end up typed in.
 
