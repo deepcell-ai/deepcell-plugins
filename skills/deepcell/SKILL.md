@@ -66,9 +66,9 @@ the question:
    say what a figure means, with evidence and arguments, building to one
    conclusion that answers the question and says what would overturn it.
 5. **Present** what the user asked for, once the conclusion is recorded. A
-   Deck explains — each slide one claim, made visible by a chart, a diagram or
-   a callout. A Document is precise — each claim as strong as its evidence,
-   the limits stated.
+   Deck is a presentation with its own story for its audience, never the
+   Reasoning retold: one point a slide, shown as an infographic. A Document is
+   precise — each claim as strong as its evidence, the limits stated.
 
 Each step links into the ones before it, and each surface owns its content.
 Recalculation is mechanical; a changed assumption also marks the connected
