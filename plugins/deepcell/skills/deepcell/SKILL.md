@@ -307,10 +307,10 @@ unless the user typed one first or nothing else names the thing.
 End every turn in delivery state: "I'm now correcting the provenance, then
 I'll write the memo" reads as a delivery to someone who finds no memo. Your
 last words name the file as saved and what remains, and point into it, never
-re-tell it. Delivered work closes in a few short lines, under 1,500 characters,
-no table: the answer in a sentence; what changed this time; which numbers or
-conclusions need attention — what moved, what rests on a soft assumption,
-what awaits review; what the reader will most likely ask next, and where.
+re-tell it. Delivered work closes in a few lines for the person, in chat, never
+in the file — no table, no tally of checks: the answer; what changed this time;
+which numbers or conclusions need attention — what moved, what rests on a soft
+assumption, what awaits review; what they will most likely ask next, and where.
 
 # Converting what exists
 
