@@ -36,8 +36,8 @@ Done means it answers all three without you in the room.
 **"What is the answer?"** A conclusion, and the question it answers.
 
 **"Why is this what it is?"** A number is computed from its drivers, not typed
-in, and the drivers trace to something stated. A claim has an argument and
-evidence, both recorded, not implied.
+in, and the drivers trace to something stated. A reason shows what it rests
+on, recorded, not implied.
 
 **"What if I don't believe X?"** The premise a reader would push on is stated
 and connected to what rests on it. Changing a driver recomputes its
@@ -62,9 +62,9 @@ the question:
    assumptions for judgment.
 3. **Model** only what must be computed to answer it; nothing to derive, no
    Spreadsheet.
-4. **Conclude** in Reasoning (the user sees it as the Cheatsheet): claims that
-   say what a figure means, with evidence and arguments, building to one
-   conclusion that answers the question and says what would overturn it.
+4. **Conclude** in Reasoning (the user sees it as the Cheatsheet): one answer,
+   the reasons that say what each figure means, their assumptions, quotations
+   and risks.
 5. **Present** what the user asked for, once the conclusion is recorded. A
    Deck is a presentation with its own story for its audience, never the
    Reasoning retold: one point a slide, shown as an infographic. A Document is
@@ -137,6 +137,8 @@ Not steps, and in no order. Apply them with judgment.
   a recommendation that states a figure is worded last, once that figure is
   final, and cites it.
 - State what you assumed: an unstated assumption makes work unreviewable.
+  Shape it as the answer, the few reasons it would fall without, and each
+  assumption under the reason it holds up, one per driver.
 - Author and read back in batches: a stage's items, calcs, blocks, their
   attributes, source cites, calc fixes, claims and edges are one `apply`, its
   scattered cells and ids one `read` (`deepcell guide generate/structure`).
@@ -220,16 +222,16 @@ offer to. A question never becomes a new file, model or deck unasked.
 
 # How a finding is stated
 
-A label, a headline and a caption are the shortest thing anyone reads, and
-often the only thing. Write the finding, not the subject it belongs to, and
-state the quantity you point at: gesturing at a number the file holds ("at the
-observed rate") is the substitution this format exists to end. Two clauses at
-most, in the register of the deliverable, not of the run that produced it. A
+A label, a headline and a caption are the shortest thing anyone reads, often
+the only one. Write the finding, not its subject, and state the quantity you
+point at: gesturing at a number the file holds ("at the observed rate") is the
+substitution this format exists to end. Two clauses at most — a Reasoning label
+80 characters, 40 in Chinese — in the deliverable's register, not the run's. A
 judgment word — comfortable, attractive, well above — sits beside the bound
-number it judges, or goes: it is what goes stale first. In Chinese, say the
-finding itself, never the frame around it — no 不是…而是…, no 一个…一个…. Per
-surface: `deepcell guide orient/surface-ownership`; per claim kind: `deepcell
-ref claim`.
+number it judges, or goes: it is what goes stale first. In Chinese, state
+the finding, never a frame around it — no 不是…而是…, no 一个…一个…. Per
+surface: `deepcell guide orient/surface-ownership`; per role: `deepcell ref
+role`.
 
 # Reporting what you did
 
