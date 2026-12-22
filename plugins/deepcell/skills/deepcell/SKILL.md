@@ -67,7 +67,7 @@ the question:
    and risks.
 5. **Present** what the user asked for, once the conclusion is recorded. A
    Deck is a presentation with its own story for its audience, never the
-   Reasoning retold: one point a slide, shown as an infographic. A Document is
+   Reasoning retold: one point a slide. A Document is
    precise — each claim as strong as its evidence, the limits stated.
 
 Each step links into the ones before it, and each surface owns its content.
